@@ -1,75 +1,82 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=250&section=header&text=Olá!%20Eu%20sou%20o%20LuizFelipe&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" />
-</div>
+# 👨‍💻 Hey, I'm a Vibe Coder!
 
-<h2 align="center"> Arquiteto de Ideias & AI Maker 🚀 </h2>
+### 🚀 Aspiring Developer | Vibe Coder | AI Enthusiast
 
-<div align="center">
-  <p><strong>Transformando imaginação em software através de Inteligência Artificial.</strong></p>
-</div>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Turning+ideas+into+code;Building+with+AI+%F0%9F%A4%96;Learning+something+new+every+day;Future+Software+Developer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=Turning+ideas+into+code;Building+with+AI+%F0%9F%A4%96;Learning+something+new+every+day;Future+Software+Developer)" alt="Typing SVG" />
+\</p>
 
-<br>
-
-### 💡 Sobre mim
-
-Acredito que o futuro da programação não é apenas escrever código linha por linha, mas saber **o que pedir, como pedir e como orquestrar a tecnologia**. Minha especialidade é a Engenharia de Prompt e a Arquitetura de Sistemas: eu trago a visão de negócios, a lógica de funcionamento e a experiência do usuário, enquanto utilizo as melhores IAs do mercado para gerar, estruturar e otimizar o código.
-
-- 🧠 **Minha principal linguagem:** A Lógica e a Criatividade.
-- 🤖 **Meu superpoder:** Traduzir problemas complexos em prompts perfeitos para a IA.
-- 🏗️ **O que eu construo:** Aplicativos Desktop, Painéis de Administração, Bots para Discord, etc.
-- 🎯 **Meu foco atual:** Criar ecossistemas de software robustos e automatizados.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Vibe%20Coder-000000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Vibe%20Coder-000000?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI%20Enthusiast-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/AI%20Enthusiast-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Always%20Learning-007ACC?style=for-the-badge&logo=bookstack&logoColor=white](https://img.shields.io/badge/Always%20Learning-007ACC?style=for-the-badge\&logo=bookstack\&logoColor=white)" />
+\</p>
 
 ---
 
-### 🧰 Meu Arsenal de Ferramentas (Tech & AI Stack)
+## 🧑‍🚀 About Me
 
-<div align="center">
-  
-  **Inteligências Artificiais que eu orquestro:** <br>
-  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlebard&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-238636?style=for-the-badge&logo=githubcopilot&logoColor=white" />
+I'm a technology enthusiast passionate about programming, artificial intelligence, and software development.
 
-  <br><br>
-  **Tecnologias que minhas aplicações utilizam:** <br>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</div>
+Currently, I'm exploring the world of **Vibe Coding**, combining creativity, problem-solving, and AI-powered tools to turn ideas into real projects.
 
-<br>
+- 💻 Exploring software development and programming.
+- 🤖 Building and experimenting with AI-assisted coding.
+- 📚 Constantly learning new technologies and development concepts.
+- 🌎 Improving my English skills.
+- ⚡ Turning ideas into reality, one project at a time.
+
+## 🤖 AI Tools I Use
+
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge\&logo=openai\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=claude\&logoColor=white)" />
+\</p>
+
+## 🛠️ Technologies & Interests
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,react,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,react,git,github,vscode\&theme=dark)" /> \</p>
+
+\<sub>Currently exploring these technologies and expanding my knowledge.\</sub>
+
+## 🎯 Current Goals
+
+- [ ] 📖 Improve my programming skills.
+- [ ] 🌎 Become more fluent in English.
+- [ ] 🚀 Build more personal projects.
+- [ ] 🧠 Learn new technologies and frameworks.
+- [ ] 💡 Develop projects using artificial intelligence.
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+## 🐍 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
+\</p>
 
 ---
 
-### 📊 Estatísticas e Projetos
+## 💬 Developer Mindset
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LuizF13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090b" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LuizF13&theme=tokyonight&hide_border=true&background=09090b" width="48%" />
-</div>
+\<p align="center">
+&#x20; \<i>"Great things are built one line of code at a time."\</i>
+\</p>
 
----
+\<p align="center">
+&#x20; \<b>🚀 Learn. Build. Experiment. Improve. Repeat.\</b>
+\</p>
 
-### 🤝 Vamos nos conectar!
-
-Se você precisa de alguém para tirar uma ideia do papel e transformar em um aplicativo real liderando IAs, me chame:
-
-<div align="center">
-  <a href="mailto:[seu-email@gmail.com]">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://discord.com/users/654071717492162570">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/luiz-felipe-correa-a1707830b">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</div>
-
-<br>
-<div align="center">
-  <i>"Não é sobre saber todas as respostas, é sobre saber fazer as perguntas certas."</i>
-</div>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=SEU_USUARIO\&style=for-the-badge\&color=blueviolet\&label=PROFILE+VIEWS)" />
+\</p>
