@@ -51,12 +51,12 @@ Currently, I'm exploring the world of **Vibe Coding**, combining creativity, pro
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=LuizF13&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=LuizF13\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LuizF13&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=LuizF13\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=LuizF13&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=LuizF13\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
 ## 🐍 Contribution Activity
@@ -78,5 +78,5 @@ Currently, I'm exploring the world of **Vibe Coding**, combining creativity, pro
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=SEU_USUARIO\&style=for-the-badge\&color=blueviolet\&label=PROFILE+VIEWS)" />
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=LuizF13\&style=for-the-badge\&color=blueviolet\&label=PROFILE+VIEWS)" />
 \</p>
